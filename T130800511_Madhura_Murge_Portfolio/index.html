@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2 class="logo">My Portfolio</h2>
+    <nav>
+        <ul>
+            <li onclick="showSection('about')">About Me</li>
+            <li onclick="showSection('skills')">Skills</li>
+            <li onclick="showSection('projects')">Projects</li>
+            <li onclick="showSection('resume')">Resume</li>
+            <li onclick="showSection('contact')">Contact</li>
+        </ul>
+    </nav>
+    <button class="dark-btn" onclick="toggleDarkMode()">🌙</button>
+</header>
+
+<section id="about" class="active">
+    <h1>About Me</h1>
+    <img src="assets/profile.jpg" class="profile-img">
+    <p>Hello! I am a web developer passionate about creating interactive and responsive websites.</p>
+</section>
+
+<section id="skills">
+    <h1>My Skills</h1>
+    <div class="skill">
+        <p>HTML</p>
+        <div class="bar"><div style="width: 90%;"></div></div>
+    </div>
+    <div class="skill">
+        <p>CSS</p>
+        <div class="bar"><div style="width: 80%;"></div></div>
+    </div>
+    <div class="skill">
+        <p>JavaScript</p>
+        <div class="bar"><div style="width: 70%;"></div></div>
+    </div>
+</section>
+
+<section id="projects">
+    <h1>Projects</h1>
+    <div class="project-card">
+        <img src="assets/project1.png">
+        <h3>Project 1</h3>
+        <p>A simple description of your project goes here.</p>
+    </div>
+</section>
+
+<section id="resume">
+    <h1>My Resume</h1>
+    <a href="assets/resume.pdf" class="resume-btn" download>Download Resume</a>
+</section>
+
+<section id="contact">
+    <h1>Contact Me</h1>
+    <form id="contactForm" onsubmit="return validateForm()">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Email">
+        <textarea id="message" placeholder="Message"></textarea>
+        <button type="submit">Submit</button>
+    </form>
+    <h3>Important Links</h3>
+    <a href="https://github.com/" target="_blank">GitHub</a> |
+    <a href="https://linkedin.com/" target="_blank">LinkedIn</a>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
